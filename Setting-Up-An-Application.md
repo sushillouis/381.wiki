@@ -1,5 +1,3 @@
-# Setting Up An Application
-
 This tutorial will cover the necessary steps to create and compile a project using Ogre rendering engine and associated libraries.
 
 Here is the [supplementary video](https://www.youtube.com/watch?v=S-jU5LNgZik) for these instructions.
