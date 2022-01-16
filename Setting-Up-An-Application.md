@@ -31,7 +31,7 @@ Before proceeding to further steps you should verify the following things. *If y
         - Select `Folder`
 
 3. Add your source code to the `src` and `inc` folders
-    - For example you can use the first tutorial source code here
+    - For example you can use the [intro tutorial source code located here.](https://github.com/sushillouis/381/tree/main/tutorials/intro)
 4. Set the project properties
     - Right click on your project folder
     - Click `Properties`
