@@ -6,3 +6,4 @@
 **Ogre Tutorials**  
 
 - [Basic Tutorial Introduction](wiki/Basic-Tutorial-Introduction)
+- [Basic Tutorial 1: Your First Scene](wiki/Basic-Tutorial-1:-Your-First-Scene)
