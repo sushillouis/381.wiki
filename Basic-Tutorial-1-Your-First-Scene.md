@@ -9,7 +9,7 @@ The full source for this tutorial is [here](https://github.com/sushillouis/381/t
 Prerequisites
 This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application).
 
-![first](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorial1/Basic%20Tutorial%201_files/tiki-download_file.png)
+![first](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorial1/Basic%20Tutorial%201_files/tiki-download_file.php)
 
 ## How Ogre Works
 We are going to provide a quick introduction to the basic elements of an Ogre scene.
