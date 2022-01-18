@@ -16,8 +16,7 @@ src/TutorialApplication.cpp
 ```
 Compile and run your application with these new files included. You should see the overlay displaying information about the rendering statistics. If you're still having trouble, then refer to the Troubleshooting section of Setting Up An Application.
 
-![Tutorial Application Render Window](https://github.com/sushillouis/381/img/render-window.png)
-
+![render-window](https://github.com/sushillouis/381/blob/main/img/render-window.png)
 ## Notes
 When the tutorial shifts to a new method it will always be mentioned explicitly. For example, you will see: "Add the following to the beginning of `createScene:`" If a new code section is reached and nothing has been mentioned, then you can assume the code continues exactly where the last section left off. If you spot any cases where this isn't true, then please leave a comment or make the change yourself.
 
