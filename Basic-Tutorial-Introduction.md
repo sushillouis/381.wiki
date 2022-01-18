@@ -5,7 +5,7 @@ Every tutorial will begin with an introduction and a screenshot to demonstrate t
 ## Setup
 Before you can begin this series, you have to set up a basic Ogre project. If you need help with this, then you can read Setting Up An Application. It has setup information for each OS, a number of different IDEs, and a section about building with cmake. It also has a section that covers the framework we will be using for the tutorial.
 
-To start this series, you will need four files that can be downloaded here. Copy these files into your project (make sure to get the files that match your version/OS):
+To start this series, you will need four files that can be downloaded from this repository here. Copy these files into your project like this:
 
 ```
 inc/BaseApplication.h
@@ -14,9 +14,11 @@ src/BaseApplication.cpp
 inc/TutorialApplication.h
 src/TutorialApplication.cpp
 ```
+
 Compile and run your application with these new files included. You should see the overlay displaying information about the rendering statistics. If you're still having trouble, then refer to the Troubleshooting section of Setting Up An Application.
 
-![render-window](https://github.com/sushillouis/381/blob/main/img/render-window.png)
+![render-window](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorialIntroduction/Basic%20Tutorial%20Introduction_files/tiki-download_file.png)
+
 ## Notes
 When the tutorial shifts to a new method it will always be mentioned explicitly. For example, you will see: "Add the following to the beginning of `createScene:`" If a new code section is reached and nothing has been mentioned, then you can assume the code continues exactly where the last section left off. If you spot any cases where this isn't true, then please leave a comment or make the change yourself.
 
