@@ -9,36 +9,7 @@ The full source for this tutorial is [here](https://github.com/sushillouis/381/t
 Prerequisites
 This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application).
 
-![first](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorial1/Basic%20Tutorial%201_files/tiki-download_file.php)
-
-Table of contents
-Prerequisites
-How Ogre Works
-SceneManager
-SceneNode
-Entity
-Setting Up the Scene
-Coordinates Systems
-Adding Another Entity
-More About Entities
-More About SceneNodes
-Changing An Entity's Scale
-Rotating An Entity
-The Ogre Environment
-Libraries and Plugins
-Main library
-Plugins
-Third-party Plugins
-Testing vs Release
-Configuration Files
-Plugin Configuration
-Resource Configuration
-Media Configuration
-Ogre Configuration
-Quake 3 Settings Configuration
-Conclusion
-Next
- 
+![first](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorial1/Basic%20Tutorial%201_files/tiki-download_file.png)
 
 ## How Ogre Works
 We are going to provide a quick introduction to the basic elements of an Ogre scene.
