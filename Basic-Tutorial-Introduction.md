@@ -5,7 +5,7 @@ Every tutorial will begin with an introduction and a screenshot to demonstrate t
 ## Setup
 Before you can begin this series, you have to set up a basic Ogre project. If you need help with this, then you can read Setting Up An Application. It has setup information for each OS, a number of different IDEs, and a section about building with cmake. It also has a section that covers the framework we will be using for the tutorial.
 
-To start this series, you will need four files that can be downloaded here. Copy these files into your project like this:
+To start this series, you will need four files that can be downloaded [here](https://github.com/sushillouis/381/tree/main/tutorials/intro). Copy these files into your project like this:
 
 ```
 inc/BaseApplication.h
