@@ -101,7 +101,7 @@ Note: Entities do not need to be pooled like they are in some graphics engines. 
 
 The getName method returns the name of an [`Entity`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_entity.html), and the getParent[`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html) method returns the [`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html) that the [`Entity`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_entity.html) is attached to. In our case, this would be the root [`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html).
 
-## More About [`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html)s
+## More About SceneNodes
 The [`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html) class is very complex. For now, we will only cover some of the most useful methods.
 
 You can set the position after creating the node with setPosition. This is still relative to its parent node. You can move an objective relative to its current position by using translate.
