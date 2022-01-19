@@ -1,6 +1,6 @@
 This tutorial will cover the necessary steps to create and compile a project using Ogre3D Rendering Engine and associated libraries.
 
-Here is the video tutorial for these steps.  
+Here is the [video tutorial](https://www.youtube.com/watch?v=S-jU5LNgZik) for these steps.  
 
 [![supplementary video](https://img.youtube.com/vi/S-jU5LNgZik/maxresdefault.jpg)](https://www.youtube.com/watch?v=S-jU5LNgZik)
 
