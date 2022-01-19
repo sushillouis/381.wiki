@@ -138,7 +138,7 @@ Take a few seconds to soak this in. Relativity is hard. That's why it took an Ei
 
 Lastly, you can get a [`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html) or [`Entity`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_entity.html) by its name (if you gave it one), by calling get[`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html) or getEntity, which are [`SceneManager`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html) methods. This way you don't have to keep a pointer to all of your [`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html)s. You should generally only define pointers for nodes you will use often.
 
-Changing An [`Entity`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_entity.html)'s Scale
+Changing An Entity's Scale
 We can set the scale of an [`Entity`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_entity.html) by calling setScale. This method allows us to provide a scale factor for each dimension. Let's add another Ogre head and give it a different scale for demonstration. We will also position it so it fits well on the screen.
 ```cpp
 Ogre::Entity* ogreEntity3 = mSceneMgr->createEntity("ogrehead.mesh");
@@ -152,7 +152,7 @@ Compile and run your application. You should see a fat Ogre head up top.
 
 ![Image](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/three-ogre-heads.png)
 
-## Rotating An [`Entity`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_entity.html)
+## Rotating An Entity
 An [`Entity`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_entity.html)'s rotation can be changed using the yaw, pitch, and roll methods.
 
 ![rotations](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/rotations.png)
