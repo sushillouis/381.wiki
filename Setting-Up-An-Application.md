@@ -48,10 +48,12 @@ Before proceeding to further steps you should verify your environment matches th
                 - `/usr/include/ois`
             - Select `Libraries` under `GCC C++ Linker`
             - Add the following `Libraries (-l)`
-                - `OgreMain`
-                - `OgreOverlay`
-                - `OIS`
-                - `boost_system `
+```
+                + OgreMain
+                + OgreOverlay
+                + OIS
+                + boost_system 
+```
             - Add the following `Library search path (-L)`
                 - `/usr/local/lib`
                 - `/usr/lib/x86_64-linux-gnu`
