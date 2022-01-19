@@ -1,1 +1,9 @@
 Welcome to the 381 wiki!
+
+- [Setting up the CS381 VM (optional)](https://github.com/sushillouis/381/wiki/Setting-up-a-CS381-VM)
+- [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application)  
+
+**Ogre Tutorials**  
+
+- [Basic Tutorial 0: Introduction](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction)
+- [Basic Tutorial 1: Your First Scene](https://github.com/sushillouis/381/wiki/Basic-Tutorial-1-Your-First-Scene)
