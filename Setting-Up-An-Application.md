@@ -33,7 +33,7 @@ Before proceeding to further steps you should verify your environment matches th
      - Select `Folder`
 
 ### Add your source code to the `src` and `inc` folders
-- For example you can use the [intro tutorial source code located here.](https://github.com/sushillouis/381/tree/main/tutorials/intro)
+- For example you can find .cpp and .h files to use from the first tutorial [intro tutorial source code located here.](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction)
 
 ### Set the project properties
 
@@ -76,3 +76,6 @@ Clone `resource.cfg` and `plugin.cfg` config files into your project root direct
 ```
 
 ### Build and Run
+
+## Next
+[Ogre Basic Tutorial Intro](https://github.com/sushillouis/381/wiki/Basic-Tutorial-1-Your-First-Scene)
