@@ -3,9 +3,9 @@ This is where you should first start when learning Ogre. This tutorial series wi
 Every tutorial will begin with an introduction and a screenshot to demonstrate the final product. Each tutorial will also provide links to the completed source code.
 
 ## Setup
-Before you can begin this series, you have to set up a basic Ogre project. If you need help with this, then you can read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application). It has setup information for each OS, a number of different IDEs, and a section about building with cmake. It also has a section that covers the framework we will be using for the tutorial.
+Before you can begin this series, you have to set up a basic Ogre project. If you need help with this, then you can read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application).
 
-To start this series, you will need four files that can be downloaded [here](https://github.com/sushillouis/381/tree/main/tutorials/intro). Copy these files into your project with matching directories:
+For this tutorial we are only interested in getting a render window open. The files that support this tutorial can be downloaded [here](https://github.com/sushillouis/381/tree/main/tutorials/intro). Copy these files into your project with matching directories:
 
 ```
 inc/BaseApplication.h
@@ -13,9 +13,11 @@ inc/TutorialApplication.h
 
 src/BaseApplication.cpp
 src/TutorialApplication.cpp
+
+resources.cfg
 ```
 
-Compile and run your application with these new files included. You should see the overlay displaying information about the rendering statistics. If you're still having trouble, then refer to the Troubleshooting section of Setting Up An Application.
+Build and run your application with these new files included. You should see the overlay displaying information about the rendering statistics. If you're still having trouble, then refer to the Troubleshooting section of Setting Up An Application.
 
 ![render-window](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorialIntroduction/Basic%20Tutorial%20Introduction_files/tiki-download_file.png)
 
