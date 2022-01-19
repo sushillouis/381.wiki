@@ -1,6 +1,6 @@
 **CS 381 Wiki**  
 
-- [Home](wiki/Home)  
+- [Home](https://github.com/sushillouis/381/wiki)  
 - [Setting up the CS381 VM (optional)](https://github.com/sushillouis/381/wiki/Setting-up-a-CS381-VM)
 - [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application)  
 
