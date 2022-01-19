@@ -60,11 +60,13 @@ light->setPosition(20, 80, 50);
 ```
 We now have a basic scene set up. Compile and run your application. You should see an Ogre's head on your screen. This is only the beginning...
 
-Image
+![single-ogre-head](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/ogre-head.png)
 
 Coordinates Systems
 Before we go on, let's cover some basics of Ogre's coordinate system. Ogre, like many other graphics engines, uses the x-z plane as the "floor" in a scene. This means that the y-axis is the vertical axis to ensure Ogre is using a right-handed coordinate system(external link).
-Cartesian coordinate system
+
+![Cartesian coordinate system](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/coordinate-system.png)
+
 The x-axis starts with negative values to the left and increases to the right (passing through zero at the origin). The z-axis runs forwards and backwards. The positive direction of the z-axis points "out of the screen". So if a character walks towards the screen, then its z value will be increasing. Finally, the y-axis runs from the bottom to the top. Values that are "below ground" are negative. Don't take these terms in parenthesis literally. You can put the ground wherever you want. It is just to help you orient yourself in the scene.
 
 When you run your application, notice how your Ogre head is facing towards the camera down the positive z-axis. This is a property of the mesh itself and the orientation of the camera. Cameras are covered in a later tutorial. The Ogre head is sitting at the origin of our world, (0, 0, 0). The direction the head is facing by default is a result of which way it was facing when it was originally modeled. You can effectively change this from within Ogre as well, but it will require some knowledge of quaternions, which aren't really covered until the Intermediate Tutorials.
@@ -90,7 +92,7 @@ This is the same thing we did the first time, except we are now providing a Vect
 
 Compile and run your application. Your Ogre head should have a buddy.
 
-Image
+![two-ogre-heads](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/two-ogre-heads.png)
 
 ## More About Entities
 The Entity(external link) class is very extensive. We will now introduce just a few more of its methods that will be useful. The Entity class has setVisible and isVisible methods. If you want an Entity to be hidden, but you still need it later, then you can use this function instead of destroying the Entity and rebuilding it later.
@@ -148,12 +150,12 @@ ogreNode3->attachObject(ogreEntity3);
 ```
 Compile and run your application. You should see a fat Ogre head up top.
 
-![Image](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorial1/Basic%20Tutorial%201_files/tiki-download_file(3).php)
+![Image](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/three-ogre-heads.png)
 
 ## Rotating An Entity
 An Entity's rotation can be changed using the yaw, pitch, and roll methods.
 
-![Image](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorial1/Basic%20Tutorial%201_files/tiki-download_file(4).php)
+![rotations](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/rotations.png)
 
 These methods will take either an Ogre::Degree(external link) or Ogre::Radian(external link). As the picture demonstrates, rotation around the y-axis is called yaw, around the x-axis is called pitch, and around the z-axis is called roll. These are terms often used in describing the movements of an aircraft.
 
@@ -170,7 +172,7 @@ ogreNode4->attachObject(ogreEntity4);
 ```
 Compile and run your application. We should now have a rotated Ogre head in our scene.
 
-![Image](https://www.cse.unr.edu/~sushil/class/381/tutorials/OgreTutorialsCache/OgreBasicTutorial1/Basic%20Tutorial%201_files/tiki-download_file.php)
+![final-application](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/ogre-heads.png)
 
 ## The Ogre Environment
 The library and configuration files for Ogre can be found in the 'bin' folder of your OgreSDK. You should use the debug files when building your application in debug mode.
