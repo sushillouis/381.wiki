@@ -49,15 +49,16 @@ Before proceeding to further steps you should verify your environment matches th
             - Select `Libraries` under `GCC C++ Linker`
             - Add the following `Libraries (-l)`
 ```
-                + OgreMain
-                + OgreOverlay
-                + OIS
-                + boost_system 
+OgreMain
+OgreOverlay
+OIS
+boost_system 
 ```
             - Add the following `Library search path (-L)`
-                - `/usr/local/lib`
-                - `/usr/lib/x86_64-linux-gnu`
-
+```
+/usr/local/lib
+/usr/lib/x86_64-linux-gnu
+```
 5. Clone `resource.cfg` and `plugin.cfg` config files into your project root directory
     - /usr/local/share/OGRE/resource.cfg
     - /usr/local/share/OGRE/plugin.cfg
