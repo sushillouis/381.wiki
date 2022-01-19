@@ -3,7 +3,7 @@ This is where you should first start when learning Ogre. This tutorial series wi
 Every tutorial will begin with an introduction and a screenshot to demonstrate the final product. Each tutorial will also provide links to the completed source code.
 
 ## Setup
-Before you can begin this series, you have to set up a basic Ogre project. If you need help with this, then you can read Setting Up An Application. It has setup information for each OS, a number of different IDEs, and a section about building with cmake. It also has a section that covers the framework we will be using for the tutorial.
+Before you can begin this series, you have to set up a basic Ogre project. If you need help with this, then you can read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application). It has setup information for each OS, a number of different IDEs, and a section about building with cmake. It also has a section that covers the framework we will be using for the tutorial.
 
 To start this series, you will need four files that can be downloaded [here](https://github.com/sushillouis/381/tree/main/tutorials/intro). Copy these files into your project with matching directories:
 
