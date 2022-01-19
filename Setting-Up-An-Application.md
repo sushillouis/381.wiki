@@ -6,7 +6,7 @@ Here is the [video tutorial](https://www.youtube.com/watch?v=S-jU5LNgZik) for th
 
 ## Prerequisites
 
-Before proceeding to further steps you should verify the following things. *If you are using the ECC machines these should be installed already.*
+Before proceeding to further steps you should verify your environment matches the following. *If you are using the ECC machines or a provided VM these should be installed already.*
 
 * You are working in a LinuxOS
 * Ogre (1.9.1) is installed
