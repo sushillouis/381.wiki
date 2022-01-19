@@ -33,7 +33,7 @@ Before proceeding to further steps you should verify your environment matches th
      - Select `Folder`
 
 ### Add your source code to the `src` and `inc` folders
-- For example you can find .cpp and .h files to use from the first tutorial [intro tutorial source code located here.](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction)
+- For example you can find .cpp and .h files to use from the initial tutorial [Ogre Basic Tutorial Introduction](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction).
 
 ### Set the project properties
 
