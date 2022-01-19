@@ -41,4 +41,4 @@ Later...
 These should be read as one single if statement.
 
 ## Next
-Basic Tutorial 1
+[Basic Tutorial 1](https://github.com/sushillouis/381/wiki/Basic-Tutorial-1-Your-First-Scene)
