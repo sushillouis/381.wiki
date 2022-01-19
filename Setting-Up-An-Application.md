@@ -28,12 +28,12 @@ Before proceeding to further steps you should verify your environment matches th
     - Open Perspective (if prompted)
 
 ### Create `src` and `inc` folders in project folder
-    - Right click on your project folder
-        - Hover over `New`
-        - Select `Folder`
+- Right click on your project folder
+     - Hover over `New`
+     - Select `Folder`
 
 ### Add your source code to the `src` and `inc` folders
-    - For example you can use the [intro tutorial source code located here.](https://github.com/sushillouis/381/tree/main/tutorials/intro)
+- For example you can use the [intro tutorial source code located here.](https://github.com/sushillouis/381/tree/main/tutorials/intro)
 
 ### Set the project properties
 
