@@ -78,4 +78,4 @@ Clone `resource.cfg` and `plugin.cfg` config files into your project root direct
 ### Build and Run
 
 ## Next
-[Ogre Basic Tutorial Intro](https://github.com/sushillouis/381/wiki/Basic-Tutorial-1-Your-First-Scene)
+[Ogre Basic Tutorial Intro](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction)
