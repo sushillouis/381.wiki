@@ -163,7 +163,7 @@ Let's put this to use and place a rotated [`Entity`](https://www.ogre3d.org/docs
 ```cpp
 Ogre::Entity* ogreEntity4 = mSceneMgr->createEntity("ogrehead.mesh");
  
-Ogre::[`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html)* ogreNode4 = mSceneMgr->getRoot[`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html)()->createChild[`SceneNode`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_node.html)();
+Ogre::SceneNode* ogreNode4 = mSceneMgr->getRootSceneNode()->createChildSceneNode();
 ogreNode4->setPosition(-84, 48, 0);
 ogreNode4->roll(Ogre::Degree(-90));
 ogreNode4->attachObject(ogreEntity4);
