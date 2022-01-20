@@ -117,7 +117,14 @@ There are other overloads of the Plane constructor that let us pass a second vec
 
 Now we'll ask the [`MeshManager`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_mesh_manager.html) to create us a mesh using our Plane blueprint. The [`MeshManager`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_mesh_manager.html) is already keeping track of the resources we loaded when initializing our application. On top of this, it can create new meshes for us.
 ```cpp
-Ogre::MeshManager::getSingleton().createPlane( "ground", Ogre::ResourceGroupManager::DEFAULT_RESOURCE_GROUP_NAME, plane, 1500, 1500, 20, 20, true, 1, 5, 5, Ogre::Vector3::UNIT_Z);
+Ogre::MeshManager::getSingleton().createPlane(
+ "ground", 
+ Ogre::ResourceGroupManager::DEFAULT_RESOURCE_GROUP_NAME, 
+ plane, 
+ 1500, 1500, 20, 20, 
+ true, 
+ 1, 5, 5, 
+ Ogre::Vector3::UNIT_Z);
 ```
 This is a complicated method, and we're not entirely equipped to understand all of it yet. You can read through the [`MeshManager`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_mesh_manager.html) class specification if you want to learn more now. Basically, we've created a new mesh called "ground" with a size of 1500x1500.
 
