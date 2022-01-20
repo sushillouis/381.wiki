@@ -7,3 +7,4 @@ Welcome to the 381 wiki!
 
 - [Basic Tutorial 0: Introduction](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction)
 - [Basic Tutorial 1: Your First Scene](https://github.com/sushillouis/381/wiki/Basic-Tutorial-1-Your-First-Scene)
+- [Basic Tutorial 2: Lights, Cameras, and Shadows](https://github.com/sushillouis/381/wiki/Basic-Tutorial-2:-Lights,-Cameras,-and-Shadows)
