@@ -154,7 +154,11 @@ Now the [`SceneManager`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scen
 
 Ogre provides three types of lighting.
 
-Ogre::Light::LT_POINT - This [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) speads out equally in all directions from a point. Ogre::Light::LT_SPOTLIGHT - This [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) works like a flashlight. It produces a solid cylinder of light that is brighter at the center and fades off. Ogre::Light::LT_DIRECTIONAL - This [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) simulates a huge source that is very far away - like daylight. [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) hits the entire scene at the same angle everywhere. The [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) class has a wide range of properties. Two of the most important are the diffuse and specular color. Each material script defines how much specular and diffuse lighting a material reflects. These properties will be covered in some of the later tutorials.
+1. Ogre::Light::LT_POINT - This [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) speads out equally in all directions from a point. 
+2. Ogre::Light::LT_SPOTLIGHT - This [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) works like a flashlight. It produces a solid cylinder of light that is brighter at the center and fades off. 
+3. Ogre::Light::LT_DIRECTIONAL - This [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) simulates a huge source that is very far away - like daylight. [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) hits the entire scene at the same angle everywhere. 
+
+The [`Light`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_light.html) class has a wide range of properties. Two of the most important are the diffuse and specular color. Each material script defines how much specular and diffuse lighting a material reflects. These properties will be covered in some of the later tutorials.
 
 ## Creating a Light
 
