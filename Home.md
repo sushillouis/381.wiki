@@ -1,7 +1,7 @@
 Welcome to the 381 wiki!
 
 - [Setting up the CS381 VM (optional)](https://github.com/sushillouis/381/wiki/Setting-up-a-CS381-VM)
-- [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application)  
+- [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Ogre-Application-in-Eclipse)  
 
 **Ogre Tutorials**  
 
