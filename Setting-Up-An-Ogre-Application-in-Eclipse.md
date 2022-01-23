@@ -13,6 +13,17 @@ Before proceeding to further steps you should verify your environment matches th
 * Eclipse IDE is installed with CDT Tools
 * GCC and cmake is installed
 
+## Installing Eclipse CDT tools
+
+[Eclipse CDT (C/C++ Development Tooling)](https://www.eclipse.org/cdt/) is a set of Ecplise plugins that provide C and C++ extensions to Eclipse.
+
+To install CDT:
+* Open Eclipse
+* Navigate to the `Help` option and Click `Marketplace`
+* Search "CDT"
+* Look for the Official Eclipse CDT plugin "Ecplise C/C++ IDE CDT X.XX (202X-XX)"
+* Click `Install`
+
 ## Setting up an C++ Project Using Ogre Libraries in Eclipse IDE
 
 ### Create new C/C++ project folder
