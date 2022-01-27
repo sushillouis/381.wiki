@@ -1,5 +1,5 @@
 Welcome to the 381 wiki!
-
+- [How to install Ogre (optional)](https://github.com/sushillouis/381/wiki/How-to-install-Ogre-1.9-in-Ubuntu)
 - [Setting up the CS381 VM (optional)](https://github.com/sushillouis/381/wiki/Setting-up-a-CS381-VM)
 - [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application)  
 
