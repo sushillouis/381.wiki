@@ -87,7 +87,7 @@ The concept of a listener class is used in many different programming situations
 In Ogre, we can register a listener class to be notified during different stages in the frame rendering process. This class is called the [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html). The [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) declares three callback methods:
 ```cpp
 virtual bool frameStarted(const FrameEvent&)	// called before each frame is rendered
-virtual bool frameRenderingQueued(const FrameEvent&)	// called just before the rendering buffers are flipped
+virtual bool frameRenderingQueued(const FrameEvent&)	// called just before the rendering buffers are flipped (new image is displayed on the screen)
 virtual bool frameEnded(const FrameEvent&)	// called right after each frame is rendered
 ```
 If any of these methods returns false, then your application will exit its rendering loop. Make sure to return true when using any of these methods while you want your application to continue rendering.
@@ -96,7 +96,7 @@ The `FrameEvent` struct contains two variables, but only `timeSinceLastFrame` is
 
 If you have multiple [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html)s active in your scene, it is important to know you are not guaranteed they will be called in any particular order. If you need to ensure that things occur in a specific order, then you should use a single [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) and make all of the calls in the correct order.
 
-Which of these methods you should use depends on your particular needs. If you are doing normal per frame updates, then you should generally put those in [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3). This method is called right before the GPU begins to flip you rendering buffers. For performance reasons, you want to keep your CPU busy while the GPU does its work. The other methods are useful when you must set up things at a specific time during the rendering process. This kind of thing becomes more common when you add something like a physics library to your application.
+Which of these methods you should use depends on your particular needs. If you are doing normal per frame updates, then you should generally put those in [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3). This method is called right before the GPU begins to flip your rendering buffers. For performance reasons, you want to keep your CPU busy while the GPU does its work. The other methods are useful when you must set up things at a specific time during the rendering process. This kind of thing becomes more common when you add something like a physics library to your application.
 
 ## How the FrameListener Works
 To better understand how the listener process works, we will look at the [`Ogre::Root::renderOneFrame`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_root.html#aeaad25268c0ad8007ce8961a32242c77) method:
