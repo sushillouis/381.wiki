@@ -92,7 +92,7 @@ virtual bool frameEnded(const FrameEvent&)	// called right after each frame is r
 ```
 If any of these methods returns false, then your application will exit its rendering loop. Make sure to return true when using any of these methods while you want your application to continue rendering.
 
-The FrameEvent struct contains two variables, but only timeSinceLastFrame is useful from the [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html). This variable keeps track of how many seconds have passed since the last call to `frameStarted` or `frameEnded` respectively. So if you check this variable in `frameStarted`, it will contain the time since the last call to `frameStarted`, and if you check it in `frameEnded`, it will contain the time since the last call to `frameEnded`.
+The `FrameEvent` struct contains two variables, but only `timeSinceLastFrame` is useful from the [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html). This variable keeps track of how many seconds have passed since the last call to `frameStarted` or `frameEnded` respectively. So if you check this variable in `frameStarted`, it will contain the time since the last call to `frameStarted`, and if you check it in `frameEnded`, it will contain the time since the last call to `frameEnded`.
 
 If you have multiple [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html)s active in your scene, it is important to know you are not guaranteed they will be called in any particular order. If you need to ensure that things occur in a specific order, then you should use a single [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) and make all of the calls in the correct order.
 
@@ -144,7 +144,7 @@ class BaseApplication
 ```
 As you can see, BaseApplication actually serves as a number of different listeners. BaseApplication implements createFrameListener and [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3), both of which we overrode in Basic Tutorial 3.
 
-For a listener to receive notifications, it has to register itself with our instance of Ogre::Root. This allows Ogre::Root to call the [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html)'s callback methods whenever a FrameEvent occurs. To register our [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html), we use the Ogre::Root::addFrameListener method. A [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) can ask to no longer be notified of FrameEvents by using removeFrameListener.
+For a listener to receive notifications, it has to register itself with our instance of Ogre::Root. This allows Ogre::Root to call the [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html)'s callback methods whenever a `FrameEvent` occurs. To register our [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html), we use the Ogre::Root::addFrameListener method. A [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) can ask to no longer be notified of `FrameEvent`s by using removeFrameListener.
 
 If you look at BaseApplication, you can see that it uses this method in createFrameListener to register itself with Ogre::Root:
 ```cpp
@@ -160,7 +160,7 @@ static Ogre::Real toggleTimer = 0.0;
 static Ogre::Real rotate = .13;
 static Ogre::Real move = 250;
 ```
-The last two variables will be used for movement later. toggleTimer will be used to set how long the system waits before toggling the light again. mouseDownLastFrame will be used to keep track of whether the left mouse button was held down during the last frame. If we do not do this, then the unbuffered input would turn the light on and off many times whenever we clicked. This is because the user's click will almost assuredly last longer than one frame. So it would check the mouse every frame and quickly toggle the light. Sometimes this might be what you want. If you are using the input to move an Entity, then you would want to apply an acceleration to the Entity for every frame the input event is active. The variables are made static simply for convenience. They could have been class members as well, but they are only used in this method.
+The last two variables will be used for movement later. `toggleTimer` will be used to set how long the system waits before toggling the light again. mouseDownLastFrame will be used to keep track of whether the left mouse button was held down during the last frame. If we do not do this, then the unbuffered input would turn the light on and off many times whenever we clicked. This is because the user's click will almost assuredly last longer than one frame. So it would check the mouse every frame and quickly toggle the light. Sometimes this might be what you want. If you are using the input to move an Entity, then you would want to apply an acceleration to the Entity for every frame the input event is active. The variables are made static simply for convenience. They could have been class members as well, but they are only used in this method.
 
 The Object Oriented Input System (OIS) provides three primary classes for dealing with input: Keyboard, Mouse, and Joystick. These tutorials will cover the use of the Keyboard and Mouse. You can read through the Joystick class to understand how to get input from things like game controllers.
 
@@ -185,9 +185,10 @@ if (leftMouseDown && !mouseDownLastFrame)
 ```
 First, we check to see if the left mouse button was held down and we make sure it was not held down last frame. This is going to help prevent the rapid toggling problem we mentioned earlier.
 
-The last thing we do is set our mouseDownLastFrame by assigning the current value of leftMouseDown.
-
+The last thing we do is set our `mouseDownLastFrame` by assigning the current value of leftMouseDown.
+```cpp
 mouseDownLastFrame = leftMouseDown;
+```
 This ensures that it will hold the correct value next frame. This is why mouseDownLastFrame had to be a static variable. It needed to persist between calls like a class member would.
 
 ## Calling the Input Function
@@ -201,12 +202,13 @@ This makes sure that we only continue running the application if the input is pr
 Compile and run the application. You should now be able to turn the light on and off by clicking the left mouse button. The Camera controller should still work fine, because we are calling `BaseApplication::frameRenderingQueued`.
 
 ## Another Method to Avoid Rapid Toggling
-A drawback of our current method is that we would need to add a new boolean for every input event we wanted to keep track of. If we wanted to use the right mouse button, then we would need a rightMouseDownLastFrame variable as well. One way to get around this is by using a timer that resets after either mouse button has been pressed. We simply start the timer countdown after the first click and then only allow another click to affect the light if the timer has passed zero. This is what we'll use the toggleTimer variable for.
+A drawback of our current method is that we would need to add a new boolean for every input event we wanted to keep track of. If we wanted to use the right mouse button, then we would need a rightMouseDownLastFrame variable as well. One way to get around this is by using a timer that resets after either mouse button has been pressed. We simply start the timer countdown after the first click and then only allow another click to affect the light if the timer has passed zero. This is what we'll use the `toggleTimer` variable for.
 
-The first thing we do is decrease the toggleTimer value by the amount of time that has passed since the last frame. Add the following to [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3) right after our previous code:
-
+The first thing we do is decrease the `toggleTimer` value by the amount of time that has passed since the last frame. Add the following to [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3) right after our previous code:
+```cpp
 toggleTimer -= fe.timeSinceLastFrame;
-This will make sure toggleTimer is decreased each frame. Once it reaches zero, then we can reset the timer and allow another click to be processed.
+```
+This will make sure `toggleTimer` is decreased each frame. Once it reaches zero, then we can reset the timer and allow another click to be processed.
 ```cpp
 if ((toggleTimer < 0) && mMouse->getMouseState().buttonDown(OIS::MB_Right))
 {
@@ -281,7 +283,7 @@ Compile and run the application. You should now be able to move the ninja around
 ## Conclusion
 This tutorial has introduced the use of unbuffered input. This is a form of input handling where the state of the input device is queried when the information is needed through the use of methods like `isKeyDown`. This differs from buffered input where the input events are stored in a buffer and then dealt with as a group. This type of input will be the topic of the next tutorial.
 
-The second important topic that was introduced in this tutorial was the notion of a listener class. In particular, we went into detail about Ogre's [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) class. After registering this class with our Ogre::Root object, its "callback methods" were automatically called every time a FrameEvent occurred. If performance is the main goal, then it is best to do updates in the [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3) callback method, because we want our CPU to have things to do while our GPU blocks to swap all of the rendering buffers.
+The second important topic that was introduced in this tutorial was the notion of a listener class. In particular, we went into detail about Ogre's [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) class. After registering this class with our Ogre::Root object, its "callback methods" were automatically called every time a `FrameEvent` occurred. If performance is the main goal, then it is best to do updates in the [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3) callback method, because we want our CPU to have things to do while our GPU blocks to swap all of the rendering buffers.
 
 ## Next
 [Basic Tutorial 5](https://github.com/sushillouis/381/wiki/Basic-Tutorial-5:-Buffered-Input)
