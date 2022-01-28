@@ -1,6 +1,12 @@
 > **Tutorial Introduction** This tutorial will expand on the use of Lights in a scene and using them to cast shadows. It will also cover the basics of using the  [`Camera`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_camera.html) in Ogre.
 
-## The full source for this tutorial is [here](https://github.com/sushillouis/381/tree/main/tutorials/tutorial2)
+## Download this tutorial source code with git
+```
+cd ~/Downloads &&
+git clone https://github.com/sushillouis/381 &&
+cp -r 381/tutorials/tutorial2 . &&
+rm -rf 381
+```
 
 Prerequsites This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Ogre-Application-in-Eclipse). This tutorial is also part of the Basic Tutorials series and knowledge from the previous tutorials will be assumed.
 
