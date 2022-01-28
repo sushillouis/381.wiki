@@ -12,7 +12,7 @@ git clone https://github.com/sushillouis/381 &&
 cp -r 381/tutorials/intro . &&
 rm -rf 381
 ```
-then you should see a folder containing the following files in your downloads
+Then you should see a folder containing the following files in your downloads
 ```
 intro/BaseApplication.h
 intro/TutorialApplication.h
