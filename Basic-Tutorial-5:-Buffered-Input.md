@@ -17,7 +17,7 @@ This tutorial assumes that you already know how to set up an Ogre project and co
 There is a 'tudorhouse.mesh' included in the Samples directory with Ogre, but the texture `fw12b.jpg` no longer seems to be included with Ogre installs so it needs to manually be added to your resources.cfg. We will include it with the source code for this tutorial.
 
 After adding the mesh and texture to your project, you need to make sure this material entry is in one of your material scripts:
-```mat
+```
 material Examples/TudorHouse
 {
 	technique
