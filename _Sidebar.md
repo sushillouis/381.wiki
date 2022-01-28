@@ -12,3 +12,4 @@
 - [Basic Tutorial 2: Lights, Cameras, and Shadows](https://github.com/sushillouis/381/wiki/Basic-Tutorial-2:-Lights,-Cameras,-and-Shadows)
 - [Basic Tutorial 3: Sky, Fog, and Terrain](https://github.com/sushillouis/381/wiki/Basic-Tutorial-3:-Sky,-Fog,-and-Terrain)
 - [Basic Tutorial 4: Unbuffered Input and Listeners](https://github.com/sushillouis/381/wiki/Basic-Tutorial-4:-Unbuffered-Input-and-Listeners)
+- [Basic Tutorial 5: Buffered Input](https://github.com/sushillouis/381/wiki/Basic-Tutorial-5:-Buffered-Input)
