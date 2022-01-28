@@ -12,7 +12,7 @@ rm -rf 381
 ![img](https://github.com/sushillouis/381/blob/main/tutorials/tutorial3/img/skybox.png?raw=true)
 
 ## Prerequisites
-This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read Setting Up An Application. This tutorial is also part of the Basic Tutorials series and knowledge from the previous tutorials will be assumed.
+This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. This tutorial is part of the Basic Tutorials series and knowledge from the previous tutorials will be assumed.
 
 # SkyBoxes
 A [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is basically a huge textured cube that surrounds all of the objects in your scene. It is one of the methods for simulating a sky. We will need six textures (images) defined by a material to cover all of the interior faces of the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36). All six image files must end with the location followed by the image extension. 
