@@ -9,7 +9,7 @@ git clone https://github.com/sushillouis/381 &&
 cp -r 381/tutorials/tutorial1 . &&
 rm -rf 381
 ```
-Prerequisites
+## Prerequisites
 This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application).
 
 ![final-render-window](https://github.com/sushillouis/381/blob/main/tutorials/tutorial1/img/ogre-heads.png)
