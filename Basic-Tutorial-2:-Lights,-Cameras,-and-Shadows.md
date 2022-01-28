@@ -254,4 +254,4 @@ There are a lot of different settings we've covered that allow you to customize 
 
 Full Source The full source for this tutorial is here.
 
-Next Basic Tutorial 3
+[Next Basic Tutorial 3](https://github.com/sushillouis/381/wiki/Basic-Tutorial-3:-Sky,-Fog,-and-Terrain)
