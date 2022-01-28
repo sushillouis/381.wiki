@@ -14,6 +14,8 @@ Download Ogre version 1.9.1
 git clone --depth 1 --branch v1.9.1 https://github.com/OGRECave/ogre.git
 ```
 
+Navigate into the newly downloaded ogre folder
+
 Make build directory and move into it, stage the installation with cmake
 ```bash
 mkdir build && cd build && cmake ..
