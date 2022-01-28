@@ -1,4 +1,4 @@
-> **TUTORIAL INTRODUCTION** This tutorial will focus on a brief introduction to simulating a sky using `Skyboxe`s, `SkyDome`s, and `SkyPlane`s. Furthermore, we will explain how to add a fog effect to the scene. The final part of this tutorial rendering terrain in a scene. We will cover the basic set up that needs to be done, and we will introduce the use of lighting with terrains.
+> **TUTORIAL INTRODUCTION** This tutorial will focus on a brief introduction to simulating a sky using `Skyboxe`s, [`SkyDome`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#add758e3fa5df1291df9ff98b2594d35b)s, and [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf)s. Furthermore, we will explain how to add a fog effect to the scene. The final part of this tutorial rendering terrain in a scene. We will cover the basic set up that needs to be done, and we will introduce the use of lighting with terrains.
 
 ## Download this tutorial source code with git
 ```
@@ -15,7 +15,7 @@ rm -rf 381
 This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read Setting Up An Application. This tutorial is also part of the Basic Tutorials series and knowledge from the previous tutorials will be assumed.
 
 # SkyBoxes
-A `SkyBox` is basically a huge textured cube that surrounds all of the objects in your scene. It is one of the methods for simulating a sky. We will need six textures (images) defined by a material to cover all of the interior faces of the `SkyBox`. All six image files must end with the location followed by the image extension. 
+A [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is basically a huge textured cube that surrounds all of the objects in your scene. It is one of the methods for simulating a sky. We will need six textures (images) defined by a material to cover all of the interior faces of the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36). All six image files must end with the location followed by the image extension. 
 
 example:
 
@@ -26,37 +26,37 @@ example:
 `sky_lf.jpg`  
 `sky_rt.jpg`  
 
-Included in this tutorial is a space-themed `SkyBox` but the images and material need to be added manually. Insert the `skybox` folder into your project directory and update the resources.cfg as shown below
+Included in this tutorial is a space-themed [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) but the images and material need to be added manually. Insert the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) folder into your project directory and update the resources.cfg as shown below
 
 ```
 FileSystem=skybox
 ```
 
-It is very easy to include a `SkyBox` in your scene.
+It is very easy to include a [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) in your scene.
 
 Add the following to the end of createScene() in TutorialApplication.cpp
 ```cpp
 mSceneMgr->setSkyBox(true, "SpaceSkyBox");
 ```
-Compile and run your application. That's all there is to it. The `SkyBox` will look really grainy because we are using a rather low resolution collection of textures.
+Compile and run your application. That's all there is to it. The [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) will look really grainy because we are using a rather low resolution collection of textures.
 
-The first parameter of this method determines whether or not to immediately enable the `SkyBox`. If you want to later disable the `SkyBox` you can call `mSceneMgr->setSkyBox(false, "")`. This disables the `SkyBox`.
+The first parameter of this method determines whether or not to immediately enable the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36). If you want to later disable the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) you can call `mSceneMgr->setSkyBox(false, "")`. This disables the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36).
 
-The third and fourth parameters to setSkyBox are important to understand. We have allowed them to take their default values in our call. The third parameter is the distance between the Camera and the `SkyBox`. Make this change to your call:
+The third and fourth parameters to setSkyBox are important to understand. We have allowed them to take their default values in our call. The third parameter is the distance between the Camera and the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36). Make this change to your call:
 ```cpp
 mSceneMgr->setSkyBox(true, "SpaceSkyBox", 300);
 ```
-Compile and run your application. Nothing has changed. This is because the fourth parameter sets whether or not to render the `SkyBox` before the rest of the scene. If the `SkyBox` is rendered first, then no matter how close it is the rest of your scene objects will be rendered on top of it. Now try this call:
+Compile and run your application. Nothing has changed. This is because the fourth parameter sets whether or not to render the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) before the rest of the scene. If the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is rendered first, then no matter how close it is the rest of your scene objects will be rendered on top of it. Now try this call:
 ```cpp
 mSceneMgr->setSkyBox(true, "SpaceSkyBox", 300, false);
 ```
-Compile and run your application again. This time you should definitely see something different. Only a small patch of terrain should exist below the camera. Move around and notice what is happening. The `SkyBox` is being rendered only 300 pixels away from the Camera and it is no longer being rendered before everything else. This means the `SkyBox` is drawn over terrain that is farther than 300 units away from the Camera.
+Compile and run your application again. This time you should definitely see something different. Only a small patch of terrain should exist below the camera. Move around and notice what is happening. The [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is being rendered only 300 pixels away from the Camera and it is no longer being rendered before everything else. This means the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is drawn over terrain that is farther than 300 units away from the Camera.
 
 You can get a modest performance boost by not rendering the SkyBox first, but as you can see, you'll need to make sure not to cause strange problems like this when doing it. For the most part, leaving these additional parameters at their defaults is good enough. Although you may want to purposely use this strange culling behavior in your application. Try not to get to locked into how things are "supposed to work". If something catches your eye, then play around with it.
 
 ## Ogre Example Skys
 
-If you want to use some other materials for the `SkyBox`, Ogre comes with example materials already installed here
+If you want to use some other materials for the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36), Ogre comes with example materials already installed here
 ```
 /usr/local/share/OGRE/Media/materials/scripts/Examples.material
 ``` 
@@ -76,13 +76,13 @@ mSceneMgr->setSkyBox(true, "Examples/CloudySky");
 > Note: This old version of Ogre has several missing images associated with materials. If the material does not load properly you will see a yellow/black textured sky or an error message.
 
 ## SkyDomes
-Another method of simulating a sky is the `SkyDome`. The sky texture is still applied to a huge cube that surrounds the scene, but the textures is projected in such a way that it appears to create a dome over the scene. The best way to understand this is to see it in practice. Comment out our call to setSkyBox and add the following line:
+Another method of simulating a sky is the [`SkyDome`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#add758e3fa5df1291df9ff98b2594d35b). The sky texture is still applied to a huge cube that surrounds the scene, but the textures is projected in such a way that it appears to create a dome over the scene. The best way to understand this is to see it in practice. Comment out our call to setSkyBox and add the following line:
 ```cpp
 mSceneMgr->setSkyDome(true, "Examples/CloudySky", 5, 8);
 ```
 Compile and run your application. Make sure to move the `Camera` to the edge of the terrain so you can better idea of what is being done. The main drawback to this method is that the texture won't cover the bottom face of the cube. You would need to make sure a user could not accidentally see behind the curtain.
 
-The first two parameters of the setSkyDome method are the same as setSkyBox. You can disable the `SkyDome` in the same way as well. The third parameter is the curvature for the dome projection. It is suggested to use values between 2 and 65. Lower values will produce a better effect at far distances, but higher values will cause less distortion of the texture. The fourth parameter is the number of times the texture will be tiled. This parameter is a Ogre::Real value. You can tile your texture 3.14 times if you want. The last two parameters are the distance and whether or not to draw the SkyDome first. These are the same last two parameters we had with setSkyBox.
+The first two parameters of the setSkyDome method are the same as setSkyBox. You can disable the [`SkyDome`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#add758e3fa5df1291df9ff98b2594d35b) in the same way as well. The third parameter is the curvature for the dome projection. It is suggested to use values between 2 and 65. Lower values will produce a better effect at far distances, but higher values will cause less distortion of the texture. The fourth parameter is the number of times the texture will be tiled. This parameter is a Ogre::Real value. You can tile your texture 3.14 times if you want. The last two parameters are the distance and whether or not to draw the SkyDome first. These are the same last two parameters we had with setSkyBox.
 
 ## SkyPlanes
 The third method for simulating sky is rather different from the first two. This method will use a single plane. The first thing we need to do is create a Plane object. Comment out our call to setSkyDome and add the following:
@@ -93,22 +93,22 @@ plane.normal = Ogre::Vector3::NEGATIVE_UNIT_Y;
 ```
 We've defined a plane by providing a distance from the origin (d) and a vector that is normal to our plane (normal). By choosing the the negative unit vector along the y-axis we have a plane that is parallel to the ground and facing downwards.
 
-Now we can create the `SkyPlane`.
+Now we can create the [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf).
 ```cpp
 mSceneMgr->setSkyPlane(true, plane, "Examples/SpaceSkyPlane", 1500, 75);
 ```
-The fourth parameter is the size of the `SkyPlane` (1500x1500 units), and the fifth parameter is number of times to tile the texture.
+The fourth parameter is the size of the [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf) (1500x1500 units), and the fifth parameter is number of times to tile the texture.
 
-Compile and run your application. Again, the texture we are using is rather low-resolution. A high definition texture would look much better. It also doesn't tile very well. These issuse can both be fixed by using higher quality resources. The real problem is that it is very likely a user will be able to see the end of the SkyPlane as soon as they move anywhere near the edge of the terrain. For this reason, a `SkyPlane` is often used most in scenes that have high walls. In these cases, a `SkyPlane` offers a decent increase in performance over the other techniques.
+Compile and run your application. Again, the texture we are using is rather low-resolution. A high definition texture would look much better. It also doesn't tile very well. These issuse can both be fixed by using higher quality resources. The real problem is that it is very likely a user will be able to see the end of the SkyPlane as soon as they move anywhere near the edge of the terrain. For this reason, a [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf) is often used most in scenes that have high walls. In these cases, a [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf) offers a decent increase in performance over the other techniques.
 
-The `SkyPlane` has some other attributes that can be used to produce a better effect. The sixth parameter of the set`SkyPlane` method is the "renderFirst" parameter we covered for the past two methods. The seventh parameter allows us to specify a curvature for the `SkyPlane`. This will pull down the corners of the `SkyPlane` turning it into a curved surface instead of a flat plane. If we set the curvature to something other flat, we also need to set the number of segments Ogre should use to render the `SkyPlane`. When the `SkyPlane` was a flat plane, everything was one large square, but if we add curvature, then it will require a more complicated geometry. The eighth and ninth parameters to the function are the number of segments for each dimension of the plane.
+The [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf) has some other attributes that can be used to produce a better effect. The sixth parameter of the set[`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf) method is the "renderFirst" parameter we covered for the past two methods. The seventh parameter allows us to specify a curvature for the [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf). This will pull down the corners of the [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf) turning it into a curved surface instead of a flat plane. If we set the curvature to something other flat, we also need to set the number of segments Ogre should use to render the [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf). When the [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf) was a flat plane, everything was one large square, but if we add curvature, then it will require a more complicated geometry. The eighth and ninth parameters to the function are the number of segments for each dimension of the plane.
 
 Let's test this out. Make these changes to our call:
 ```cpp
 mSceneMgr->setSkyPlane(
   true, plane, "Examples/SpaceSkyPlane", 1500, 50, true, 1.5, 150, 150);
 ```
-Compile and run the application. This should help the look of our `SkyPlane` a bit. Go to the edge of the terrain to get a better look at what was done with the curvature.
+Compile and run the application. This should help the look of our [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf) a bit. Go to the edge of the terrain to get a better look at what was done with the curvature.
 
 ## Fog
 Like practically everything in graphics programming, the fog effect in Ogre is an illusion. Ogre does not render a fog object into our scene. Instead, it simply applies a filter to our scene. This filter allows the `Viewport`'s background color to show through our scenery to varying degrees based on the object's distance from the `Camera`. What this means is that your fog will have the same color has your `Viewport`'s background color.
@@ -148,7 +148,7 @@ Compile and run your application to see the difference this makes.
 
 # Terrain (OPTIONAL)
 
-> Note: several people have had issues with this part of the tutorial so it is optional.
+> Note: several people have had issues with this part of the tutorial so it is optional. Good luck!
 
 ![img](https://github.com/sushillouis/381/raw/main/tutorials/tutorial3/img/img0.png?raw=true)
 
@@ -556,6 +556,6 @@ These macros will ensure that any memory that was allocated by Ogre is released 
 ## Conclusion
 This tutorial covered the basics of using the Ogre Terrain System. We gave a brief overview of the setup that needs to be done to allow the importing of a terrain heightmap into our scene. We mentioned the notion of a TerrainGroup although we only used one Terrain object in our "group" for this tutorial. We also made sure to initialize our terrain with a directional light so that we would get specular reflections and shadows cast across our terrain.
 
-We also covered the different methods Ogre offers to simulate a sky in your scene. These included: `SkyBox`es, `SkyDome`s, and `SkyPlane`s. Finally, we introduced Ogre's fog effects. Fog is rendered by applying a filter to our scene that allows the `Viewport`'s background color to bleed through our scene based on distance from our `Camera`.
+We also covered the different methods Ogre offers to simulate a sky in your scene. These included: [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36)es, [`SkyDome`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#add758e3fa5df1291df9ff98b2594d35b)s, and [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf)s. Finally, we introduced Ogre's fog effects. Fog is rendered by applying a filter to our scene that allows the `Viewport`'s background color to bleed through our scene based on distance from our `Camera`.
 
 This is a tutorial that you should spend a lot of time experimenting with. All of these features can be configured a great deal, and you can create some very convincing scenes with just what we've covered so far.
