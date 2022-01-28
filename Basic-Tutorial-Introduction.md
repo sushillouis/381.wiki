@@ -5,7 +5,13 @@ Every tutorial will begin with an introduction and a screenshot to demonstrate t
 ## Setup
 Before you can begin this tutorial series, you have to set up a basic Ogre project. If you need help with this, then you can read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application).
 
-For this tutorial we are only interested in getting a render window open. The files that support this tutorial can be downloaded [here](https://github.com/sushillouis/381/tree/main/tutorials/intro). Copy these files into your project with matching directories:
+For this tutorial we are only interested in getting a render window open. Download this tutorial source code with git by copy and pasting the entire command below into your terminal.
+```
+cd ~/Downloads &&
+git clone https://github.com/sushillouis/381 &&
+cp -r 381/tutorials/tutorial4 . &&
+rm -rf 381
+```
 
 ```
 inc/BaseApplication.h
