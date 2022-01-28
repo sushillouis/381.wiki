@@ -9,18 +9,16 @@ For this tutorial we are only interested in getting a render window open. Downlo
 ```
 cd ~/Downloads &&
 git clone https://github.com/sushillouis/381 &&
-cp -r 381/tutorials/tutorial4 . &&
+cp -r 381/tutorials/intro . &&
 rm -rf 381
 ```
-
+then you should see a folder containing the following files in your downloads
 ```
-inc/BaseApplication.h
-inc/TutorialApplication.h
-
-src/BaseApplication.cpp
-src/TutorialApplication.cpp
-
-resources.cfg
+intro/BaseApplication.h
+intro/TutorialApplication.h
+intro/BaseApplication.cpp
+intro/TutorialApplication.cpp
+intro/resources.cfg
 ```
 
 Build and run your application with these new files included. You should see the overlay displaying information about the rendering statistics. If you're still having trouble, then refer to the Troubleshooting section of Setting Up An Application.
