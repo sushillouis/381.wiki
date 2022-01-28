@@ -2,8 +2,13 @@
 
 We'll start with an explanation of some of the basic concepts in Ogre. Don't worry, this first tutorial has a little more explanation than the rest, but that changes very quickly once you get to the later tutorials. We will be building plenty of things. We just have to lay a little groundwork first, so you have somewhere to stand.
 
-The full source for this tutorial is [here](https://github.com/sushillouis/381/tree/main/tutorials/tutorial1).
-
+## Download this tutorial source code with git
+```
+cd ~/Downloads &&
+git clone https://github.com/sushillouis/381 &&
+cp -r 381/tutorials/tutorial1 . &&
+rm -rf 381
+```
 Prerequisites
 This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application).
 
