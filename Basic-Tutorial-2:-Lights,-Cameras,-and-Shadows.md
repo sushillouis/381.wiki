@@ -8,7 +8,8 @@ cp -r 381/tutorials/tutorial2 . &&
 rm -rf 381
 ```
 
-Prerequsites This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Ogre-Application-in-Eclipse). This tutorial is also part of the Basic Tutorials series and knowledge from the previous tutorials will be assumed.
+## Prerequsites 
+This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. If you need help with this, then read [Setting Up An Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Ogre-Application-in-Eclipse). This tutorial is also part of the Basic Tutorials series and knowledge from the previous tutorials will be assumed.
 
 ![img](https://github.com/sushillouis/381/blob/main/tutorials/tutorial2/img/img.png?raw=true)
 
