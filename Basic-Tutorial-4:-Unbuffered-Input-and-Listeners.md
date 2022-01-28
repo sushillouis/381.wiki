@@ -221,7 +221,7 @@ if ((toggleTimer < 0) && mMouse->getMouseState().buttonDown(OIS::MB_Right))
 Compile and run your application. You should now be able to toggle the light with either the left or right mouse button. A side effect of our new method is that the light will slowly turn off and on if you continually hold the right mouse button.
 
 ## Moving the Ninja
-Now we are going to allow the user to move and turn the ninja using the keyboard. We will use the IJKL keys like the WASD keys are used for the Camera, and we will use U and O to turn the ninja. This one of the cases where we do not need to keep track of the event from the last frame, because we want the event to be processed every frame the keys are held down.
+Now we are going to allow the user to move and turn the ninja using the keyboard. We will use the `I` `J` `K` `L` keys like the `W` `A` `S` `D` keys are used for the Camera, and we will use `U` and `O` to turn the ninja. This one of the cases where we do not need to keep track of the event from the last frame, because we want the event to be processed every frame the keys are held down.
 
 The first thing we'll do is create a vector to hold the direction we want to move the ninja. Add the following to processUnbufferedInput right after the mouseDownLastFrame assignment:
 ```cpp
@@ -232,12 +232,12 @@ When the I key is pressed, we want the ninja to move straight forward. In the ni
 if (mKeyboard->isKeyDown(OIS::KC_I))
   dirVec.z -= move;
 ```
-For the K key, we do the same thing in the other direction to move the ninja backwards.
+For the `K` key, we do the same thing in the other direction to move the ninja backwards.
 ```cpp
 if (mKeyboard->isKeyDown(OIS::KC_K))
   dirVec.z += move;
 ```
-We will use the U and O keys for movement up and down. This will be along the ninja's y-axis.
+We will use the `U` and `O` keys for movement up and down. This will be along the ninja's y-axis.
 ```cpp
 if (mKeyboard->isKeyDown(OIS::KC_U))
   dirVec.y += move;
@@ -266,7 +266,7 @@ Keep in mind that these do need to be separate if statements for each key. This 
 
 The last thing we need to do is apply this direction vector to our ninja's SceneNode. It may seem like the vector we have created will not correctly move our ninja, because surely as soon as the ninja turns a little, then his forward direction will no longer be along the z-axis, right? This is true in the coordinate system of our world coordinates (the coordinates of our root SceneNode), but it is not true for the local coordinate system of our ninja. This coordinate system moves along with the ninja so that its z-axis is always pointing straight ahead.
 
-By using this local coordinate system, we are able to translate the ninja correctly by using constant notions of direction. The SceneNode::translate method has a second parameter that allows us to choose which transformation space to use. We can choose from: TS_LOCAL, TS_PARENT, and TS_WORLD. If we use TS_LOCAL, then our direction vector will work almost perfectly.
+By using this local coordinate system, we are able to translate the ninja correctly by using constant notions of direction. The SceneNode::translate method has a second parameter that allows us to choose which transformation space to use. We can choose from: `TS_LOCAL`, `TS_PARENT`, and `TS_WORLD`. If we use `TS_LOCAL`, then our direction vector will work almost perfectly.
 
 The one other thing we need to worry about is consistent movement. Different computers will render frames at different speeds. This means that any changes in our application that need to happen at a steady pace will speed up or slow down based on how fast the computer updates. This is one of the most well-known problems in graphics programming and it is solved in a large number of ways. If you want to know more, this article has become a somewhat famous discussion of the topic.
 
