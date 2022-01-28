@@ -1,6 +1,12 @@
 > **TUTORIAL INTRODUCTION** This tutorial will not use the Ogre Wiki Tutorial Framework. Instead, we are going to show you how to get an application up and running without the help of the additional class. After this tutorial, you should have a basic understanding of most of the code that was hidden in the BaseApplication class.
 
-The full source for this tutorial is here.
+## Download this tutorial source code with git
+```
+cd ~/Downloads &&
+git clone https://github.com/sushillouis/381 &&
+cp -r 381/tutorials/tutorial6 . &&
+rm -rf 381
+```
 
 ## Prerequisites
 This tutorial assumes that you already know how to set up an Ogre project and compile it successfully. This tutorial is also part of the Basic Tutorials series and knowledge from the previous tutorials will be assumed.
