@@ -65,7 +65,7 @@ If you open this file you will see several materials all stored in one place. Th
 ```
 material Examples/CloudySky
 {
-...
+   ...
 }
 ``` 
 Then add the material to `setSkyBox` in TutorialApplication.cpp
