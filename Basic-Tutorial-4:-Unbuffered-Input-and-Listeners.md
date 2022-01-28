@@ -142,7 +142,7 @@ class BaseApplication
 {
   ...
 ```
-As you can see, BaseApplication actually serves as a number of different listeners. BaseApplication implements createFrameListener and [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3), both of which we overrode in Basic Tutorial 3.
+As you can see, BaseApplication actually serves as a number of different listeners. BaseApplication implements createFrameListener and [`frameRenderingQueued`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html#a2785cb38589ab9df123fa401cbda31c3).
 
 For a listener to receive notifications, it has to register itself with our instance of Ogre::Root. This allows Ogre::Root to call the [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html)'s callback methods whenever a `FrameEvent` occurs. To register our [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html), we use the Ogre::Root::addFrameListener method. A [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) can ask to no longer be notified of `FrameEvent`s by using removeFrameListener.
 
