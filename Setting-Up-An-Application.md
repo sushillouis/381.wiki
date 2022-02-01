@@ -74,11 +74,11 @@ To install CDT:
 
 ### Add the configuration files 
 
-Clone `resource.cfg` and `plugin.cfg` config files into your project root directory. Examples of these can be found in the Ogre install here:
+Clone `resource.cfg` and `plugin.cfg` config files into your project root directory. We provide these configurations in our tutorial source code and the necessary resources vary from project to project.
 
+Ogre also provides examples of these, found in the Ogre install here:
 ```
-/usr/local/share/OGRE/resource.cfg
-/usr/local/share/OGRE/plugin.cfg
+/usr/local/share/OGRE/
 ```
 
 ### Build and Run
