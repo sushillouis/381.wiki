@@ -54,7 +54,7 @@ Compile and run your application again. This time you should definitely see some
 
 You can get a modest performance boost by not rendering the SkyBox first, but as you can see, you'll need to make sure not to cause strange problems like this when doing it. For the most part, leaving these additional parameters at their defaults is good enough. Although you may want to purposely use this strange culling behavior in your application. Try not to get to locked into how things are "supposed to work". If something catches your eye, then play around with it.
 
-## Ogre Example Skys
+## Ogre Example Materials
 
 If you want to use some other materials for the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36), Ogre comes with example materials already installed here
 ```
@@ -73,7 +73,15 @@ Then add the material to `setSkyBox` in TutorialApplication.cpp
 mSceneMgr->setSkyBox(true, "Examples/CloudySky");
 ```
 
-> Note: This old version of Ogre has several missing images associated with materials. If the material does not load properly you will see a yellow/black textured sky or an error message.
+> Note: This old version of Ogre has some missing images associated with materials. If the material does not load properly you will see a yellow/black textured sky or an error message. 
+
+Ogre can also extract the contents from a zip folder. Some of the necessary images for the Ogre provided materials are located in zip folders in `/usr/local/share/OGRE/Media/packs`. To add the contents of a zip folder to your project updated the resources.cfg with "Zip=" rather than "FileSystem=" followed by the path to the content.
+
+```
+Zip=/usr/local/share/OGRE/Media/packs/cubemap.zip
+```
+
+
 
 ## SkyDomes
 Another method of simulating a sky is the [`SkyDome`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#add758e3fa5df1291df9ff98b2594d35b). The sky texture is still applied to a huge cube that surrounds the scene, but the textures is projected in such a way that it appears to create a dome over the scene. The best way to understand this is to see it in practice. Comment out our call to setSkyBox and add the following line:
