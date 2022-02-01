@@ -86,9 +86,9 @@ The concept of a listener class is used in many different programming situations
 
 In Ogre, we can register a listener class to be notified during different stages in the frame rendering process. This class is called the [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html). The [`FrameListener`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_frame_listener.html) declares three callback methods:
 ```cpp
-virtual bool frameStarted(const FrameEvent&)	// called before each frame is rendered
-virtual bool frameRenderingQueued(const FrameEvent&)	// called just before the rendering buffers are flipped (new image is displayed on the screen)
-virtual bool frameEnded(const FrameEvent&)	// called right after each frame is rendered
+virtual bool frameStarted(const FrameEvent&);		// called before each frame is rendered
+virtual bool frameRenderingQueued(const FrameEvent&);	// called just before the rendering buffers are flipped (new image is displayed on the screen)
+virtual bool frameEnded(const FrameEvent&);		// called right after each frame is rendered
 ```
 If any of these methods returns false, then your application will exit its rendering loop. Make sure to return true when using any of these methods while you want your application to continue rendering.
 
