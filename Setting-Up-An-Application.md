@@ -55,12 +55,11 @@ To install CDT:
 * Select `Includes` under `GCC C++ Compiler`
 
 * Add the following `Include paths (-l)`
-```
-"${workspace_loc:/${ProjName}/inc}"
-/usr/local/include/OGRE
-/usr/local/include/OGRE/Overlay
-/usr/include/ois
-```
+   * `"${workspace_loc:/${ProjName}/inc}"`
+   * `/usr/local/include/OGRE`
+   * `/usr/local/include/OGRE/Overlay`
+   * `/usr/include/ois`
+
 - Select `Libraries` under `GCC C++ Linker`
 
 - Add the following `Libraries (-l)`
