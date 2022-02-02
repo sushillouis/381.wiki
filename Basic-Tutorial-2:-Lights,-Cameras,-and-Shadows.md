@@ -58,17 +58,6 @@ mCamera->setNearClipDistance(5);
 ```
 You can also set the far clip distance for the Camera. This will chop off meshes in the distance. Although, you should not set the far clip distance when using stencil shadows, which we will be using in this tutorial.
 
-The last thing we'll do is create a new [`SdkCameraMan`](https://wiki.ogre3d.org/SdkCameraMan). This is the  [`Camera`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_camera.html) controller provided by OgreBites.
-```cpp
-mCameraMan = new OgreBites::SdkCameraMan(mCamera); 
-```
-
-Since we've just requested some dynamic memory, we always have to make sure it is cleaned up appropriately. In our case, the mCameraMan variable will be taken care of by the destructor for BaseApplication, because we are simply recreating the  [`Camera`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_camera.html) code that class was doing for us. If you look at BaseApplication::~BaseApplication, then you'll see this line:
-```cpp
-if (mCameraMan) delete mCameraMan; 
-```
-This sends the  [`Camera`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_camera.html) man home at the end of the day.
-
 ## Viewports 
 
 When dealing with multiple Cameras in a scene, the concept of a [`Viewport`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_viewport.html) becomes very useful. We will touch on it now, because it will help you understand more about how Ogre decides which  [`Camera`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_camera.html) to use when rendering a scene. Ogre makes it possible to have multiple SceneManagers running at the same time. It also allows you to break up the screen and use separate Cameras to render different views of a scene. This would allow the creation of things like splitscreens and minimaps. These kinds of things will be covered in later tutorials.
