@@ -24,9 +24,7 @@ To install CDT:
 * Look for the Official Eclipse CDT plugin "Ecplise C/C++ IDE CDT X.XX (202X-XX)"
 * Click `Install`
 
-## Setting up an C++ Project Using Ogre Libraries in Eclipse IDE
-
-### Create new C/C++ project folder
+# Creating a New C/C++ Project Folder
 - Click File New
 - Select `C++ Project`
 - Click `[Next]`
