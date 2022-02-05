@@ -46,7 +46,7 @@ To install CDT:
 ### Add your source code to the `src` and `inc` folders
 - For example you can find .cpp and .h files to use from the initial tutorial [Ogre Basic Tutorial Introduction](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction).
 
-### Set the project settings
+# Set the project settings
 
 * Navigate to your project ->`Properties`->`C/C++ Build`->`Settings`  
 
