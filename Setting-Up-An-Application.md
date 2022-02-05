@@ -15,6 +15,7 @@ Before proceeding to further steps you should verify your environment matches th
 
 ## Installing Eclipse CDT tools
 
+> You might already have Eclipse CDT tools installed so this step is optional.
 [Eclipse CDT (C/C++ Development Tooling)](https://www.eclipse.org/cdt/) is a set of Ecplise plugins that provide C and C++ extensions to Eclipse.
 
 To install CDT:
