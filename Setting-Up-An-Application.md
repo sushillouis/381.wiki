@@ -41,6 +41,15 @@ To install CDT:
      - Hover over `New`
      - Select `Folder`
 
+### Add the required configuration files 
+
+Clone `resource.cfg` and `plugin.cfg` config files into your project root directory. We provide these configurations in our [tutorial source code](https://github.com/sushillouis/381/tree/main/tutorials/intro) and the necessary resources vary from project to project.
+
+Ogre also provides examples of these, found in the Ogre install here:
+```
+/usr/local/share/OGRE/
+```
+
 ### Add your source code to the `src` and `inc` folders
 - For example you can find .cpp and .h files to use from the initial tutorial [Ogre Basic Tutorial Introduction](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction).
 
@@ -69,15 +78,6 @@ To install CDT:
 - Add the following `Library search path (-L)`  
    * `/usr/local/lib`
    * `/usr/lib/x86_64-linux-gnu`
-
-### Add the configuration files 
-
-Clone `resource.cfg` and `plugin.cfg` config files into your project root directory. We provide these configurations in our [tutorial source code](https://github.com/sushillouis/381/tree/main/tutorials/intro) and the necessary resources vary from project to project.
-
-Ogre also provides examples of these, found in the Ogre install here:
-```
-/usr/local/share/OGRE/
-```
 
 ### Build and Run
 
