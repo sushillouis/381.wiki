@@ -50,7 +50,7 @@ Compile and run your application. Nothing has changed. This is because the fourt
 ```cpp
 mSceneMgr->setSkyBox(true, "SpaceSkyBox", 300, false);
 ```
-Compile and run your application again. This time you should definitely see something different. Only a small patch of terrain should exist below the camera. Move around and notice what is happening. The [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is being rendered only 300 pixels away from the Camera and it is no longer being rendered before everything else. This means the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is drawn over terrain that is farther than 300 units away from the Camera.
+Compile and run your application again. This time you should definitely see something different. Only a small patch of terrain should exist below the camera. Adjust the camera position around rotation and notice what is happening. The [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is being rendered only 300 pixels away from the Camera and it is no longer being rendered before everything else. This means the [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36) is drawn over terrain that is farther than 300 units away from the Camera.
 
 You can get a modest performance boost by not rendering the SkyBox first, but as you can see, you'll need to make sure not to cause strange problems like this when doing it. For the most part, leaving these additional parameters at their defaults is good enough. Although you may want to purposely use this strange culling behavior in your application. Try not to get to locked into how things are "supposed to work". If something catches your eye, then play around with it.
 
@@ -88,7 +88,7 @@ Another method of simulating a sky is the [`SkyDome`](https://www.ogre3d.org/doc
 ```cpp
 mSceneMgr->setSkyDome(true, "Examples/CloudySky", 5, 8);
 ```
-Compile and run your application. Make sure to move the `Camera` to the edge of the terrain so you can better idea of what is being done. The main drawback to this method is that the texture won't cover the bottom face of the cube. You would need to make sure a user could not accidentally see behind the curtain.
+Reposition the `Camera` to the edge of the surface plane so you can better idea of what is being done. Compile and run your application. The main drawback to this method is that the texture won't cover the bottom face of the cube. You would need to make sure a user could not accidentally see behind the curtain.
 
 The first two parameters of the setSkyDome method are the same as setSkyBox. You can disable the [`SkyDome`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#add758e3fa5df1291df9ff98b2594d35b) in the same way as well. The third parameter is the curvature for the dome projection. It is suggested to use values between 2 and 65. Lower values will produce a better effect at far distances, but higher values will cause less distortion of the texture. The fourth parameter is the number of times the texture will be tiled. This parameter is a Ogre::Real value. You can tile your texture 3.14 times if you want. The last two parameters are the distance and whether or not to draw the SkyDome first. These are the same last two parameters we had with setSkyBox.
 
