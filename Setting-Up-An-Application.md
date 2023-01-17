@@ -10,7 +10,7 @@ Before proceeding to further steps you should verify your environment matches th
 
 * You are working in a LinuxOS
 * Ogre (1.9.1) is installed
-* Eclipse IDE is installed with CDT Tools
+* Eclipse IDE is installed (possibly without CDT Tools)
 * GCC and cmake is installed
 
 ## Installing Eclipse CDT tools
