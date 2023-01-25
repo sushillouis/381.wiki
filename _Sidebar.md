@@ -3,7 +3,8 @@
 - [Home](https://github.com/sushillouis/381/wiki)  
 - [How to install Ogre (optional)](https://github.com/sushillouis/381/wiki/How-to-install-Ogre-1.9-in-Ubuntu)
 - [Setting up the CS381 VM (optional)](https://github.com/sushillouis/381/wiki/Setting-up-a-CS381-VM)
-- [Setting Up An Ogre Application](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application)  
+- [Setting Up An Ogre Application (Cmake)](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application) 
+- [Setting Up An Ogre Application (Eclipse)](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application)  
 
 **Ogre Tutorials**  
 
