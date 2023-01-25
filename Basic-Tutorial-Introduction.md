@@ -21,7 +21,7 @@ intro/TutorialApplication.cpp
 intro/resources.cfg
 ```
 
-Build and run your application with these new files included. You should see the overlay displaying information about the rendering statistics. If you're still having trouble, then refer to the Troubleshooting section of Setting Up An Application.
+Build and run your application with these new files included. If using CMake be sure to follow the steps [here](https://github.com/sushillouis/381/wiki/Setting-Up-An-Application-(CMake)) to create a CMakeLists.txt file and a build directory! You should see the overlay displaying information about the rendering statistics. If you're still having trouble, then refer to the Troubleshooting section of Setting Up An Application.
 
 ![render-window](https://github.com/sushillouis/381/blob/main/tutorials/intro/img/blank-render-window.png?raw=true)
 
