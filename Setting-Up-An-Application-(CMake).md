@@ -35,7 +35,7 @@ configure_file(plugins.cfg plugins.cfg COPYONLY)
 configure_file(resources.cfg resources.cfg COPYONLY)
 ```
 
-Additionally the paths in to your resources.cfg file will need to point to the parent directory (..) instead of the current directory (.)
+**Additionally the paths in to your resources.cfg file will need to point to the parent directory (..) instead of the current directory (.)**
 
 ## Compilation
 
