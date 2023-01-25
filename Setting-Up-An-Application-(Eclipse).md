@@ -31,7 +31,7 @@ To install CDT:
 - Select `C++ Project`
 - Click `[Next]`
     - Option Project name: `Project`
-    - Option Executable: `Managed C/C++ Project`
+    - Option Executable: `C/C++ Managed Project`
     - Option Toolchains: `Linux GCC`
 - Click `[Next]`
     - Option Make sure `Debug` and `Release` are checked
