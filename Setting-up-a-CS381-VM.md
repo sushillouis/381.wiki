@@ -1,17 +1,13 @@
 This tutorial will cover the steps to set up our Ubuntu virtual machine inside Windows.
 
-\* Note: if you are using the ECC computers they should be bootable into Debian which has the neccessary software to do these projects. 
-
-Here is the [video tutorial](https://www.youtube.com/watch?v=jYDldC_RrVw) for these steps.  
-
-[![supplementary video](https://img.youtube.com/vi/jYDldC_RrVw/maxresdefault.jpg)](https://www.youtube.com/watch?v=jYDldC_RrVw)
+\* Note: if you are using the ECC computers they should be bootable into Debian which has the necessary software to do these projects. 
 
 # Setting up the 381VM
 
 ## Required downloads
 First download and install the following
 * [VMware Virtual Machine Player](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html)
-* [CS381-S22.ova](https://drive.google.com/file/d/1XHyrfeljajtZUoL1YKEndwMvzaL8pHEM/view?usp=sharing)
+* [CS381 VM](https://www.engr.unr.edu/CS381.zip)
 
 ## Installing VMware
 Choose next  
@@ -43,29 +39,14 @@ Then a license window will pop up, choose the first option
 Then on the next window hit finish  
 ![img](https://github.com/sushillouis/381/blob/main/tutorials/vm/img/image(9).png?raw=true)  
 
-## Importing the CS381.ova VM
+## Launching the VM
 
-On this window, hit Open a Virtual Machine  
-![img](https://github.com/sushillouis/381/blob/main/tutorials/vm/img/image(10).png?raw=true)  
-Then look in the downloads folder or wherever your downloads go for the CS381VM.ova file and click open  
-![img](https://github.com/sushillouis/381/blob/main/tutorials/vm/img/image(11).png?raw=true)  
-Then choose the name for the VM and the path for the storage file (Defaults are fine unless you want them somewhere else)  
-Then click import  
-![img](https://github.com/sushillouis/381/blob/main/tutorials/vm/img/image(12).png?raw=true)  
-This message will pop up and then click retry and it will import  
-![img](https://github.com/sushillouis/381/blob/main/tutorials/vm/img/image(13).png?raw=true)  
-Wait until the import is complete  
-![img](https://github.com/sushillouis/381/blob/main/tutorials/vm/img/image(14).png?raw=true)  
-Change the RAM and CPU allocations based on your computer's hardware by clicking on edit virtual machine settings  
-![img](https://github.com/sushillouis/381/blob/main/tutorials/vm/img/image(15).png?raw=true)  
-You can change the settings you need here  
-![img](https://github.com/sushillouis/381/blob/main/tutorials/vm/img/image(16).png?raw=true)  
-Then launch the VM by clicking on the name of the VM  
+After downloading the [CS381 VM](https://www.engr.unr.edu/CS381.zip), extract the file, and then click double on the VMware virtual machine configuration file (.vmx) file in the extracted folder to launch VMWare.
 
 Once it starts up, the credentials are below
 
-* User: student
-* Pass: student
+* Username: student
+* Password: password123
 
 # What's inside the VM?
 - Ubuntu 2020 LTS
