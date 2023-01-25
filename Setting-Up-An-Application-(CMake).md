@@ -1,3 +1,5 @@
+[Visual Studio Code]: https://code.visualstudio.com/
+
 This tutorial will cover the necessary steps to create and compile a project using Ogre3D Rendering Engine and associated libraries using CMake as our build system.
 
 ## Prerequisites
@@ -7,6 +9,7 @@ Before proceeding to further steps you should verify your environment matches th
 * You are working in a LinuxOS
 * Ogre (1.9.1) is installed
 * GCC and cmake is installed
+* [Visual Studio Code] (or another text editor of your preference)
 
 ## Setup
 
