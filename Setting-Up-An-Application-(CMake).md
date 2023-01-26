@@ -37,8 +37,6 @@ configure_file(resources.cfg resources.cfg COPYONLY)
 
 **Additionally the paths in to your resources.cfg file will need to point to the parent directory (..) instead of the current directory (.)**
 
-## Compilation
-
 It is customary to create a new folder called `build` where all of the files CMake creates (including your executable) can live. 
 **Please make sure you don't submit this folder!!**
 
@@ -49,6 +47,28 @@ make # Compile the program!
 ```
 
 You should now be able to run your program (which should be named as0!)
+
+## Visual Studio Code Integration (optional)
+
+With VSCode open, go to the extension tab on the left, search for C++ and select the C/C++ Extension Pack:
+
+![With VSCode open, go to the extension tab on the left, search for C++ and select the C/C++ Extension Pack](https://raw.githubusercontent.com/sushillouis/381/main/tutorials/VSCode0.PNG)
+
+On this page click install:
+
+![On this page click install](https://raw.githubusercontent.com/sushillouis/381/main/tutorials/VSCode1.PNG)
+
+After it has been installed make sure you restart VSCode! Then open your project with a CMakeLists.txt file in it... It should ask if you would like to configure the project in the bottom right:
+
+![It should ask if you would like to configure the project in the bottom right](https://raw.githubusercontent.com/sushillouis/381/main/tutorials/VSCode2.PNG)
+
+Once you click yes, it will bring up a list of the compilers installed on your machine... It shouldn't really matter which one you select, but prefer newer version of GCC:
+
+![Once you click yes, it will bring up a list of the compilers installed on your machine... It shouldn't really matter which one you select, but prefer newer version of GCC:](https://raw.githubusercontent.com/sushillouis/381/main/tutorials/VSCode3.PNG)
+
+You should now be able to use VSCode to build and run your project. In the blue bar which runs along the bottom of the screen, there should now be build, debug, and run buttons available: 
+
+![There should now be build, debug, and run buttons available](https://raw.githubusercontent.com/sushillouis/381/main/tutorials/VSCode4.PNG)
 
 ## Next
 [Ogre Basic Tutorial Intro](https://github.com/sushillouis/381/wiki/Basic-Tutorial-Introduction)
