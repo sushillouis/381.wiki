@@ -567,3 +567,6 @@ This tutorial covered the basics of using the Ogre Terrain System. We gave a bri
 We also covered the different methods Ogre offers to simulate a sky in your scene. These included: [`SkyBox`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#af419fca38294bef65224162b3ad4af36)es, [`SkyDome`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#add758e3fa5df1291df9ff98b2594d35b)s, and [`SkyPlane`](https://www.ogre3d.org/docs/api/1.9/class_ogre_1_1_scene_manager.html#a7f9395e50574b0d0c343036cf816c2bf)s. Finally, we introduced Ogre's fog effects. Fog is rendered by applying a filter to our scene that allows the `Viewport`'s background color to bleed through our scene based on distance from our `Camera`.
 
 This is a tutorial that you should spend a lot of time experimenting with. All of these features can be configured a great deal, and you can create some very convincing scenes with just what we've covered so far.
+
+## Next
+[Basic Tutorial 4](https://github.com/sushillouis/381/wiki/Basic-Tutorial-4:-Unbuffered-Input-and-Listeners)
