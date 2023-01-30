@@ -18,7 +18,7 @@ Navigate into the newly downloaded ogre folder
 
 Make build directory and move into it, stage the installation with cmake
 ```bash
-mkdir build && cd build && cmake ..
+mkdir build && cd build && cmake -G "Ninja" ..
 ```
 
 Build with ninja, which is similar to make but multi-threaded by default! (takes a while)
