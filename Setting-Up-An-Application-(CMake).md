@@ -35,7 +35,7 @@ configure_file(plugins.cfg plugins.cfg COPYONLY)
 configure_file(resources.cfg resources.cfg COPYONLY)
 ```
 
-**Additionally the paths in to your resources.cfg file will need to point to the parent directory (..) instead of the current directory (.)**
+This script assumes that you will have source code in a `src` directory and header files in a `inc` directory! If there are no .cpp files in `src` the cmake command will fail so either add in a simple "hello world" program or get the code for one of the tutorials/assignments first! **Additionally the paths in to your resources.cfg file will need to point to the parent directory (..) instead of the current directory (.)**
 
 It is customary to create a new folder called `build` where all of the files CMake creates (including your executable) can live. 
 **Please make sure you don't submit this folder!!**
