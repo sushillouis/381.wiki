@@ -5,7 +5,7 @@ Tested in Ubuntu versions:
 Install the following dependencies
 
 ```bash
-sudo apt-get install libgles2-mesa-dev libxt-dev libxaw7-dev nvidia-cg-toolkit libsdl2-dev doxygen cmake libfreetype6-dev libfontconfig1-dev xclip zlib1g zlib1g-dev zziplib-bin pugixml-doc libsdl2-2.0 libsdl2-dev libfreeimage-dev doxygen graphviz nvidia-cg-toolkit libboost-all-dev libpoco-doc libpoco-dev libtbb-dev libois-1.3.0v5 libois-dev mercurial libboost-all-dev automake cmake libtool libfreetype6-dev libfreeimage-dev libzzip-dev libxrandr-dev libxaw7-dev freeglut3-dev libgl1-mesa-dev libglu1-mesa-dev libxt-dev libpng16-16 nvidia-cg-toolkit libois-dev doxygen graphviz libcppunit-dev mercurial subversion git  -y 
+sudo apt-get install libgles2-mesa-dev libxt-dev libxaw7-dev nvidia-cg-toolkit libsdl2-dev doxygen cmake libfreetype6-dev libfontconfig1-dev xclip zlib1g zlib1g-dev zziplib-bin pugixml-doc libsdl2-2.0 libsdl2-dev libfreeimage-dev doxygen graphviz nvidia-cg-toolkit libboost-all-dev libpoco-doc libpoco-dev libtbb-dev libois-1.3.0v5 libois-dev mercurial libboost-all-dev automake cmake libtool libfreetype6-dev libfreeimage-dev libzzip-dev libxrandr-dev libxaw7-dev freeglut3-dev libgl1-mesa-dev libglu1-mesa-dev libxt-dev libpng16-16 nvidia-cg-toolkit libois-dev doxygen graphviz libcppunit-dev mercurial subversion git ninja -y 
 ```
 
 Download Ogre version 1.9.1
@@ -21,22 +21,16 @@ Make build directory and move into it, stage the installation with cmake
 mkdir build && cd build && cmake ..
 ```
 
-Determine how many cores your computer has and specify how many cores make should utilize. If you don't know you can check by running: 
-```bash
-grep -c ^processor /proc/cpuinfo
-```
-
-Build with make (takes a while)
+Build with ninja, which is similar to make but multi-threaded by default! (takes a while)
 
 ```bash
-make -j8
+ninja
 ```
-Note: `j8` is the number of cores you have, determined by the previous step. You should change this flag `-jX` if you have more or less available.
 
 Install the Ogre content into your system directories
 
 ```bash
-sudo make install
+sudo ninja install
 ```
 
 Finally, update the cache for the linker in a UNIX environment with libraries found in the paths specified in “/etc/ld.so.conf”.
