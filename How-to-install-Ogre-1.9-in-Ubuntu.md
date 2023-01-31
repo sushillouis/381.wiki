@@ -5,7 +5,7 @@ Tested in Ubuntu versions:
 Install the following dependencies
 
 ```bash
-sudo apt-get install libgles2-mesa-dev libxt-dev libxaw7-dev nvidia-cg-toolkit libsdl2-dev doxygen cmake libfreetype6-dev libfontconfig1-dev xclip zlib1g zlib1g-dev zziplib-bin pugixml-doc libsdl2-2.0 libsdl2-dev libfreeimage-dev doxygen graphviz nvidia-cg-toolkit libboost-all-dev libpoco-doc libpoco-dev libtbb-dev libois-1.3.0v5 libois-dev mercurial libboost-all-dev automake cmake libtool libfreetype6-dev libfreeimage-dev libzzip-dev libxrandr-dev libxaw7-dev freeglut3-dev libgl1-mesa-dev libglu1-mesa-dev libxt-dev libpng16-16 nvidia-cg-toolkit libois-dev doxygen graphviz libcppunit-dev mercurial subversion git ninja-build -y 
+sudo apt-get install automake cmake cmake doxygen doxygen doxygen freeglut3-dev git graphviz graphviz libboost-all-dev libboost-all-dev libcppunit-dev libfontconfig1-dev libfreeimage-dev libfreeimage-dev libfreetype6-dev libfreetype6-dev libgl1-mesa-dev libgles2-mesa-dev libglu1-mesa-dev libois-1.3.0v5 libois-dev libois-dev libpng16-16 libpoco-dev libpoco-doc libsdl2-2.0 libsdl2-dev libsdl2-dev libtbb-dev libtool libxaw7-dev libxaw7-dev libxrandr-dev libxt-dev libxt-dev libzzip-dev mercurial mercurial ninja-build nvidia-cg-toolkit nvidia-cg-toolkit nvidia-cg-toolkit pugixml-doc subversion xclip zlib1g zlib1g-dev zziplib-bin -y 
 ```
 
 Download Ogre version 1.9.1
